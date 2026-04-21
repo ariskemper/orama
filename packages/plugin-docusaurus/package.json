@@ -85,7 +85,7 @@
     "tap-mocha-reporter": "^5.0.3",
     "tsx": "^3.12.2",
     "typescript": "^5.0.0",
-    "webpack": "^5.75.0"
+    "webpack": "^5.104.1"
   },
   "peerDependencies": {
     "react": "^17.0.2",
